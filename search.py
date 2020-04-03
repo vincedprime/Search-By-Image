@@ -29,5 +29,5 @@ for (score, resultID) in results:
 	cv2.waitKey(0)
   
   
-  #for performing the search
+  #for performing the search in command line
   # python search.py --index index.csv --query queries/filename.txt --result-path dataset
